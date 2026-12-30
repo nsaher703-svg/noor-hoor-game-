@@ -1,26 +1,21 @@
-[README.md](https://github.com/user-attachments/files/37008423/README.md)
-# Mina & Momo's Magical Pakistan — first playable prototype
+# Noor & Hoor's Magical Pakistan
+
+A small browser-based 3D adventure prototype built with Three.js.
 
 ## Run locally
-1. Open this folder in an editor such as VS Code, or import the ZIP into Replit.
-2. Start a static web server (Replit can do this automatically). Do not open `index.html` directly as a `file://` URL because browsers may block ES module imports.
-3. The page loads Three.js from jsDelivr, so an internet connection is required.
-4. Open the preview. Choose Mina or Momo and press Start Adventure.
+
+1. Open this folder in VS Code.
+2. Install the free **Live Server** extension if needed.
+3. Right-click `index.html` and choose **Open with Live Server**.
+4. Keep an internet connection available because Three.js is loaded from jsDelivr.
 
 ## Controls
-- Move: WASD or arrow keys.
-- Jump: Space.
-- Mobile: on-screen directional buttons and Jump.
-- Collect 5 stars and mangoes.
 
-## What this prototype includes
-- Procedurally built 3D Lahore-inspired street, buildings, trees, a landmark and a rickshaw.
-- Two selectable character color/appearance variants.
-- Third-person follow camera.
-- Star and mango collectibles, score, jump, friendly cat, touch controls and mute toggle.
+- Computer: WASD or arrow keys.
+- Phone/tablet: touch and drag the virtual joystick at bottom-left, or swipe on the game view to steer.
 
-## Current prototype limitations
-- Characters and scenery are simple primitive 3D models, not final polished character assets.
-- The first version uses a lightweight arcade movement model rather than a full physics engine.
-- Sound effects are synthesized beeps; replace with licensed/original audio during polish.
-- This is a prototype, not yet tested on every mobile device/browser.
+## Game
+
+Choose Noor (pink) or Hoor (yellow), collect five stars and seven mangoes, and fill the basket. Collecting all seven mangoes starts the family mango-party celebration with Wali.
+
+This is a single-player prototype. Online two-player racing is a future feature and needs a real-time shared game service/backend; it is not included in this build.
